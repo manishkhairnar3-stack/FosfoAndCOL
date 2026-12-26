@@ -1,0 +1,38 @@
+{
+  "file": "https://raw.githubusercontent.com/manishkhairnar3-stack/FosfoAndCOL/refs/heads/main/FosfoAndColStudyUpset.csv",
+  "name": "Manish.K_FofsoAndColStudy.json",
+  "header": 0,
+  "separator": ",",
+  "skip": 0,
+  "meta": [
+    { "type": "id", "index": 0, "name": "GeneID" },
+
+    { "type": "realnumber", "index": 1, "name": "FM-Log2FC" },
+    { "type": "realnumber", "index": 2, "name": "COL-Log2FC" },
+    { "type": "realnumber", "index": 3, "name": "FM+COL-Log2FC" },
+
+    { "type": "realnumber", "index": 4, "name": "FM-Padj" },
+    { "type": "realnumber", "index": 5, "name": "COL-Padj" },
+    { "type": "realnumber", "index": 6, "name": "FM+COL-Padj" },
+
+    { "type": "text", "index": 7, "name": "Biotype" },
+    { "type": "text", "index": 8, "name": "gene" },
+    { "type": "text", "index": 9, "name": "old_ID" },
+    { "type": "text", "index": 10, "name": "Product" },
+
+    { "type": "realnumber", "index": 11, "name": "FM-Regulated" },
+    { "type": "realnumber", "index": 12, "name": "FM-UP" },
+    { "type": "realnumber", "index": 13, "name": "FM-DOWN" },
+
+    { "type": "realnumber", "index": 14, "name": "COL-Regulated" },
+    { "type": "realnumber", "index": 15, "name": "COL-UP" },
+    { "type": "realnumber", "index": 16, "name": "COL-DOWN" },
+
+    { "type": "realnumber", "index": 17, "name": "FM+COL-Regulated" },
+    { "type": "realnumber", "index": 18, "name": "FM+COL-UP" },
+    { "type": "realnumber", "index": 19, "name": "FM+COL-DOWN" }
+  ],
+  "sets": [
+    { "format": "binary", "start": 11, "end": 19 }
+  ]
+}
